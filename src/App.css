@@ -1,21 +1,30 @@
 nav {
   display: flex;
   justify-content: center;
-  gap: 20px;
-  padding: 16px;
+  gap: 28px;
+  padding: 20px;
   border-bottom: 1px solid var(--border);
 }
 
 nav a {
   text-decoration: none;
   color: var(--text-h);
-  font-weight: 600;
-  padding: 6px 12px;
-  border-radius: 6px;
+  font-size: 1.25rem;
+  font-weight: 700;
+  padding: 10px 20px;
+  border-radius: 8px;
 }
 
 nav a.active {
   background-color: var(--accent-bg);
   color: var(--accent);
   border: 1px solid var(--accent-border);
+}
+
+/* Page titles: Dragon Ball, Pokémon, at Lion King */
+h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 24px 0 16px;
+  text-align: center;
 }
